@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+}
+
+.box {
+  position: relative;
+}
+
+.sky {
+  position: absolute;
+  width: 100%;
+  height: 400px;
+}
+
+.road {
+  width: 100%;
+  height: 700px;
+}
+
+.neo {
+  position: absolute;
+  left: 36%;
+  top: 45%;
+  width: 400px;
+  height: 100px;
+  animation-name: neo;
+  animation-duration: 1.5s;
+  animation-direction: alternate-reverse;
+  animation-iteration-count: infinite;
+}
+
+@keyframes neo {
+  0% {
+    top: 45%;
+    left: 36%;
+  }
+
+  50% {
+    top: 45%;
+    left: 25%;
+    transform: rotatey(160deg);
+  }
+
+  100% {
+    top: 45%;
+    left: 45%;
+  }
+}
+
+.car_1 {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  top: 550px;
+  left: 50%;
+  animation-name: redcar;
+  animation-duration: 1.3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes redcar {
+  0% {
+    top: 550px;
+    left: 50%;
+    opacity: 90%;
+  }
+
+  25% {
+    top: 500px;
+    left: 50%;
+  }
+
+  50% {
+    top: 450px;
+    left: 49%;
+  }
+
+  75% {
+    top: 400px;
+    scale: 90%;
+    left: 47%;
+  }
+
+  100% {
+    top: 300px;
+    scale: 80%;
+    left: 43%;
+    display: none;
+  }
+}
+
+.car_2 {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  top: 550px;
+  left: 25%;
+  animation-name: yellowcar;
+  animation-duration: 1.8s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes yellowcar {
+  0% {
+    top: 550px;
+    left: 25%;
+    opacity: 90%;
+  }
+
+  25% {
+    top: 500px;
+    left: 29%;
+  }
+
+  50% {
+    top: 450px;
+    left: 32%;
+  }
+
+  75% {
+    top: 400px;
+    scale: 90%;
+    left: 35%;
+  }
+
+  100% {
+    top: 300px;
+    scale: 80%;
+    left: 48%;
+    display: none;
+  }
+}
+
+.car_3 {
+  position: absolute;
+  width: 160px;
+  height: 195px;
+  top: 550px;
+  left: 45%;
+  animation-name: graycar;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes graycar {
+  0% {
+    top: 550px;
+    left: 45%;
+    opacity: 90%;
+  }
+
+  100% {
+    top: 300px;
+    scale: 75%;
+    left: 45%;
+    display: none;
+  }
+}
+
+.header {
+  position: absolute;
+  text-align: center;
+  width: 500px;
+  height: 400px;
+  color: black;
+  top: 20%;
+  left: 33%;
+}
+
+h1 {
+  font-family: "Bitcount Grid Single", system-ui;
+  animation-name: texto;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-direction: alternate;
+}
+
+@keyframes texto {
+  0% {
+    transform: rotateX(0);
+    color: red;
+  }
+
+  25% {
+    transform: rotateX(60deg);
+  }
+
+  50% {
+    transform: rotateX(120deg);
+  }
+
+  75% {
+    transform: rotateX(240deg);
+  }
+
+  100% {
+    transform: rotateX(360deg);
+    color: purple;
+  }
+}
